@@ -1,0 +1,21 @@
+Guest: saraswati | Phone: 9709071998
+Single Room A x2 nights = Rs 6000.0
+Suite Room I x2 nights = Rs 20800.0
+Subtotal: Rs 26800.0
+Service Fee: Rs 500.0
+Total: Rs 27300.0
+--------------------------------------
+Guest: saraswati | Phone: 9709071998
+Single Room J x5 nights = Rs 18000.0
+Suite Room D x1 nights = Rs 9800.0
+Subtotal: Rs 27800.0
+Service Fee: Rs 500.0
+Total: Rs 28300.0
+--------------------------------------
+Guest: saraswati | Phone: 9709071998
+Single Room A x2 nights = Rs 6000.0
+Deluxe Room C x4 nights = Rs 30000.0
+Subtotal: Rs 36000.0
+Service Fee: Rs 500.0
+Total: Rs 36500.0
+--------------------------------------

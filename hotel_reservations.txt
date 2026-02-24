@@ -1,0 +1,12 @@
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 103 | Type: Suite | Amount: Rs 5000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
+Reservation ID: 2 | Room: 103 | Type: Suite | Amount: Rs 5000.0
+Reservation ID: 1 | Room: 101 | Type: Deluxe | Amount: Rs 3000.0
